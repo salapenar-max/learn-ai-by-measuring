@@ -12,6 +12,29 @@ If the easy example fails, the impressive example does not count. If only the ex
 
 A model agreeing with its own answer is not the measurement. A loss number from a lab, on data you cannot see, is not your score.
 
+## Learners do not start in the same place
+
+People differ in what they already believe, in how long a hard point takes, and in whether they pull a few main ideas into one structure or keep every piece. The check at the end of this guide is the same for each of them.
+
+Susan A. Ambrose, Michael W. Bridges, Michele DiPietro, Marsha C. Lovett, and Marie K. Norman, *How Learning Works: Seven Research-Based Principles for Smart Teaching* (Jossey-Bass, 2010), p. 4. Prior knowledge can help or hinder. When it is accurate and it comes to mind at the right time, it is a base for the new idea. When it is unused, too thin for the task, used at the wrong moment, or wrong, it gets in the way. On p. 19 they separate knowing a fact from knowing when to apply it.
+
+Peter C. Brown, Henry L. Roediger III, and Mark A. McDaniel, *Make It Stick: The Science of Successful Learning* (Belknap Press of Harvard University Press, 2014), chapter 6, "Get Beyond Learning Styles." A preference for how new material arrives is common (p. 145). The further claim, that a person learns better when the lesson is matched to a declared style such as visual or auditory, is the claim their cited review did not find evidence for (pp. 145–146). They name Harold Pashler, Mark McDaniel, Doug Rohrer, and Bob Bjork. I did not open that review. A form that fits the content, such as a diagram for a shape, helped the learners they describe regardless of that preference (p. 146). A difference they do treat as real is structure building. Some readers extract the main ideas into one framework. Others hold on to too many pieces to make one (pp. 153–155). Questions placed so they point at the main idea brought the second group up toward the first (p. 155). Their dynamic test has three steps: a check that shows the gap, work on that gap, and the same kind of check again (p. 152). They also say not to stay inside a preferred learning style (p. 159).
+
+*The Watchtower*, Study Edition, March 2026, "Improve Your 'Art of Teaching' in the Ministry," pp. 2–7, is a religious article about teaching in their ministry. Its religious aim stays in that article. Four moves from the pages opened here are used:
+
+- The article names limited schooling, or little natural ability, as a reason some people feel they cannot improve, and then it keeps practicing (p. 3).
+- People do not move at the same speed. A hard point can take another reading and more time (p. 10).
+- A skillful teacher listens. Ask one question, hear what the learner already thinks, then go to the one source for that point. Their caption says a skillful teacher is mainly a listener, not a talker (pp. 10–11).
+- You already know the material. Look at it as the learner sees it, and ask a capable teacher what to change. Keep the light on the thing being learned. In the article that thing is their God. Here it is the held-out check (pp. 11–13).
+
+Use whichever door you can finish. Then use the same check.
+
+1. Read the rule once. One point: the honest fit never receives `(5, 11)`.
+2. On paper, before you run anything, write what you already believe the easy check `x = 0` will do if that point is added. If you cannot write a number, write that you cannot. That sentence is what you already believe.
+3. Run `line_fit.py`. Read any error that moved, not only the word `PASS`.
+4. If the point is still hard, reread only the sentence that says the line `y = 2x` predicts `0` at `x = 0`. Answer one question: if the line is still `y = 2x`, what does `x = 0` predict? Then run again.
+5. The printed `PASS` block is the same no matter which door you used. A preferred style does not change the held-out error.
+
 ## Where the rule comes from
 
 Pedro Domingos, "A Few Useful Things to Know about Machine Learning," Communications of the ACM, 2012, author's copy: <https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf>
@@ -86,10 +109,10 @@ Label the sentence before you use it.
 
 ## What this guide does not do
 
-It does not train a model for you. It does not rank labs, products, or people. It does not copy a textbook chapter or a lab's training setup. It does not ask you to skip review on secrets, credentials, billing, or someone else's private data.
+It does not train a model for you. It does not rank labs, products, or people. It does not sort readers into learning styles. It does not copy a textbook chapter or a lab's training setup. It does not ask you to skip review on secrets, credentials, billing, or someone else's private data.
 
 ## License
 
 `line_fit.py` is MIT. See `LICENSE`.
 
-The text of this guide and of `README.zh.md` is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may copy it and change it. Say where it came from. The papers and the lab posts remain their authors' work.
+The text of this guide and of `README.zh.md` is shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may copy it and change it. Say where it came from. The papers, the books, the magazine article, and the lab posts remain their authors' work.
